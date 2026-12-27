@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name        = "achilles"
   spec.version     = Achilles::VERSION
   spec.authors     = ["Jey Geethan"]
-  spec.email       = ["jey@jeygeethan.com"]
+  spec.email       = ["opensource@rocketapex.com"]
   spec.homepage    = "https://github.com/RocketApex/achilles"
   spec.summary     = "JavaScript component lifecycle for Rails and Turbo apps"
   spec.description = "A small JavaScript lifecycle layer for Rails and Turbo applications, positioned as an explicit component-class alternative to Stimulus."

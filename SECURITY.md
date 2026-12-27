@@ -16,7 +16,7 @@ Please do not open a public GitHub issue for security vulnerabilities.
 Report security issues by email:
 
 ```text
-jey@jeygeethan.com
+opensource@rocketapex.com
 ```
 
 Include:
