@@ -33,7 +33,7 @@ participants who violate this code of conduct.
 To report a concern, email:
 
 ```text
-jey@jeygeethan.com
+opensource@rocketapex.com
 ```
 
 Reports will be reviewed privately. Please include relevant links, screenshots,
